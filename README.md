@@ -1,29 +1,19 @@
-# JupyterLite Demo
+# DSPIRA JupyterLite
 
-[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/demo)
+[Open the original browser editor](https://wvurail.org/dspira-jupyter/lab/) or
+[read the maintained Galactic Velocity Curve lesson](https://rail.wvu.edu/dspira/notebooks/velocity-curve/).
+The lesson provides an updated notebook and sample data for local analysis.
+To keep your own changes, download your notebook and data from the editor.
 
-JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
+## Published files
 
-## ✨ Try it in your browser ✨
+GitHub Pages serves the `docs/` directory on `main` at the existing address.
+It contains the exact [2022 deployment](https://github.com/WVURAIL/dspira-site/tree/archive/dspira-jupyter/published-2022).
+The `content/` directory retains the original teaching source. The published
+version also includes Lua and SQLite examples removed from the final source.
+Rebuilding from that source alone would change the public files.
 
-➡️ **https://jupyterlite.github.io/demo**
-
-![github-pages](https://user-images.githubusercontent.com/591645/120649478-18258400-c47d-11eb-80e5-185e52ff2702.gif)
-
-## Requirements
-
-JupyterLite is being tested against modern web browsers:
-
-- Firefox 90+
-- Chromium 89+
-
-## Deploy your JupyterLite website on GitHub Pages
-
-Check out the guide on the JupyterLite documentation: https://jupyterlite.readthedocs.io/en/latest/quickstart/deploy.html
-
-## Further Information and Updates
-
-For more info, keep an eye on the JupyterLite documentation:
-
-- How-to Guides: https://jupyterlite.readthedocs.io/en/latest/howto/index.html
-- Reference: https://jupyterlite.readthedocs.io/en/latest/reference/index.html
+The original [source history](https://github.com/WVURAIL/dspira-site/tree/archive/dspira-jupyter/source-2022)
+and publication history remain available through this repository's merge
+parents. The initial project used the [JupyterLite demo](https://github.com/jupyterlite/demo)
+template. The original workflow and dependency list describe that historical build.
