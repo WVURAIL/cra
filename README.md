@@ -1,5 +1,3 @@
-<div role="note" style="position: sticky; top: 0; z-index: 20; margin-bottom: 20px; padding: 12px 16px; background: #002855; color: #fff; text-align: center; font-size: 17px; line-height: 1.5;">This is the original site. <a href="https://rail.wvu.edu/dspira/teach/" style="display: inline-block; color: #eaaa00; font-weight: bold; text-decoration: underline;">Visit the new classroom resources</a></div>
-
 # Classroom Radio Astronomy
 
 ![rooftop](Students_w_Horn_roof.jpg)
