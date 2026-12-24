@@ -57,7 +57,9 @@ Print measuring models at actual size; each model lists its paper and scaling in
 Keep author credits and check third-party permissions when adapting materials.
 <p id="2018-institute-slide-decks">Dates identify source editions; older decks may differ from later recordings.</p>
 
-{% for group in site.data.teaching_documents %}
+{% assign lists = site.data.teaching_documents %}
+{% assign groups = lists.lessons | concat: lists.classroom | concat: lists.course %}
+{% for group in groups %}
 {% case group.title %}
 {% when 'Simple spectrometer' %}<details class="teaching-downloads" id="editable-gnu-radio-worksheets">
 {% when 'Astronomy lecture slides' %}<details class="teaching-downloads" id="astronomy-slides">

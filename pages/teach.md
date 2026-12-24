@@ -44,8 +44,8 @@ Each table follows the order of the lessons. **You need** is the least you need 
 {% endfor %}
 
 The [simple spectrometer worksheets]({{ '/Simple_Spectrometer' | relative_url }}) introduce GNU Radio step by step.
-For a longer sequence, follow the [seven institute labs]({{ '/institute/' | relative_url }}).
-The [drift scan exercise]({{ '/institute/' | relative_url }}#read-the-drift-scan) uses archived Green Bank Telescope observations from 2017. Students can work from saved plots with a calculator.
+For a longer sequence, follow the [seven labs of the summer course]({{ '/course/' | relative_url }}).
+The [drift scan exercise]({{ '/course/' | relative_url }}#read-the-drift-scan) uses archived Green Bank Telescope observations from 2017. Students can work from saved plots with a calculator.
 
 ## Download and adapt materials
 
@@ -60,9 +60,9 @@ Download a notebook from its preview page to adapt it for your class.
 
 | You want to | Go to |
 |---|---|
-| Run the GNU Radio labs or the telescope | [Install gr-rail]({{ '/install-software/' | relative_url }}), our package for GNU Radio. The classroom flowgraphs are in [examples/dspira](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/dspira). |
+| Run the GNU Radio labs or the telescope | [Install gr-rail]({{ '/install-software/' | relative_url }}), our package for GNU Radio. The classroom flowgraphs are in [examples/dspira](https://github.com/WVURAIL/gr-radio_astro/tree/new-site/examples/dspira). |
 | Build the horn and the stand | [Horn construction]({{ '/categories/horn-construction/' | relative_url }}) |
-| Build or buy the amplifier | [Amplifier options]({{ '/LNA' | relative_url }}). The design files are in [dspira-hardware](https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware). |
+| Build or buy the amplifier | [Amplifier options]({{ '/LNA' | relative_url }}). The design files are in [os_radio_astro_hw](https://github.com/WVURAIL/os_radio_astro_hw/tree/new-site). |
 | Ask for a receiver and an amplifier | [Telescope kits]({{ '/kits/' | relative_url }}) |
 | See what others built and measured | [LightWork memos]({{ site.lab_url }}/lightwork/) by Glen Langston and others |
 
