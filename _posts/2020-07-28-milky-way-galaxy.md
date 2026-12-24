@@ -9,11 +9,13 @@ categories: ['Astronomy']
 order: 5
 keywords: ["high school", "galaxy rotation", "Stellarium", "spreadsheet", "Doppler effect"]
 meta_description: "Explore the Milky Way with classroom models and student activities. Learn how a horn radio telescope detects hydrogen in our galaxy."
+level: "High school"
 needs: "Worksheets, a browser and a spreadsheet"
 handouts: "milky-way"
 equipment: "Student worksheets, model diagrams, a spreadsheet, and Stellarium. A telescope is needed only for the final observing activity."
 no_telescope: "Use Stellarium to find the galactic center. Save the final observing activity for a telescope session."
 preparation: "Choose activities from the sequence. Review celestial coordinates before observation planning, and prepare the model worksheets in advance."
+answers: "No answer key"
 ---
 
 
@@ -106,7 +108,7 @@ Student documents:
 
 - [Modeling the motion of the Milky Way student worksheet (view PDF)]({{ site.baseurl }}/assets/worksheets/milky-way/modeling-motion.pdf)
 - [Spreadsheet (download Excel)]({{ site.baseurl }}/assets/worksheets/milky-way/rotation-model-data.xlsx){: download=""}, or [copy the Google Sheets version](https://docs.google.com/spreadsheets/d/1gwL3GSYX-_zK7E2O1va8yNV41vwuRpVm2QRopB4B5TM/edit?usp=sharing)
-- [Model diagram (view PDF)]({{ site.baseurl }}/assets/worksheets/milky-way/model-diagram.pdf)
+- [Model diagram (view PDF)]({{ site.baseurl }}/assets/worksheets/milky-way/model-diagram.pdf). Print it at actual size, because students measure lengths on it. It takes about four sheets of paper, taped together.
 
 Three videos go with this activity:
 

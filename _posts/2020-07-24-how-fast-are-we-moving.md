@@ -9,22 +9,30 @@ categories: ['Astronomy']
 order: 3
 meta_description: "Calculate how fast Earth and the Sun move through space. Use a classroom activity to compare rotation, orbital motion, and galactic motion."
 keywords: ["orbital speed", "no telescope", "beginner", "classroom", "middle school", "high school", "Chromebook", "worksheet", "Sun", "Earth rotation"]
+level: "Middle or high school"
 needs: "A worksheet and a calculator"
 handouts: "earth-motion"
 equipment: "Internet access, a calculator, and the selected worksheet. No telescope is needed."
 no_telescope: "Choose a worksheet and use a calculator to estimate Earth’s orbital speed."
 preparation: "Choose the basic, advanced, or physics version. Read the teacher notes and check the mathematics required by your selection."
+timing: "No class time has been confirmed. The basic and advanced worksheets have four pages each. The physics worksheet has two."
+answers: "No answer key"
 ---
 This lesson is designed at three different levels.  In each, students determine the speed of the Earth around the Sun.  
 
 [Basic version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/basic.pdf){: .btn .btn-wvu-blue}
+
 The basic version introduces the task directly. Students find some information online.
 
 [Advanced version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/advanced.pdf){: .btn .btn-wvu-blue}
+
 The advanced version asks students to reason through the problem before searching online. The outcome is the same.
 
 [Physics version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/physics.pdf){: .btn .btn-wvu-blue}
+
 This version suits students familiar with universal gravitation and circular motion.
+
+There is no answer key. Work through your worksheet before class.
 
 [Teacher notes (view PDF)]({{ site.baseurl }}/assets/lessons/earth-motion/teacher-notes.pdf){: .btn .btn-wvu-blue}
 

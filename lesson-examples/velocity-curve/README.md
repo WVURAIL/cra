@@ -12,7 +12,7 @@ Code companion to the lesson
 
 Open `quadrants_ii_iii_velocity_vs_longitude.csv` and replace its rows with your measurements. Each pointing needs galactic longitude in degrees and velocity in km/s. Rerun the notebook from the top. No code changes needed.
 
-The [summer course](https://rail.wvu.edu/dspira/course/#inspect-a-recording) has questions about the sample file. When you change the sample here, check the answers there.
+The [course](https://rail.wvu.edu/dspira/course/#inspect-a-recording) has questions about the sample file. When you change the sample here, check the answers there.
 
 ## Running it
 

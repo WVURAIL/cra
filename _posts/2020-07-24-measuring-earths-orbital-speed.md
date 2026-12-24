@@ -9,15 +9,20 @@ categories: ['Astronomy']
 order: 4
 keywords: ["high school", "redshift", "Doppler effect", "orbit", "Stellarium", "spreadsheet"]
 meta_description: "Measure the speed of Earth around the Sun with radio telescope data. Use classroom models, Doppler shifts, and guided student activities."
-needs: "Worksheets, a browser and a spreadsheet"
+level: "High school"
+needs: "Worksheets, a ruler, a protractor, a browser and a spreadsheet"
 handouts: "earth-orbit"
-equipment: "Student worksheets, Stellarium, and the linked class spreadsheet. Supplied telescope data support the analysis without a telescope."
+equipment: "Student worksheets, a ruler, a protractor, Stellarium, and the linked class spreadsheet. Supplied telescope data support the analysis without a telescope."
 no_telescope: "Compare a model of Earth’s motion with the supplied observations in a spreadsheet."
-preparation: "Start with motion, coordinate systems, and Doppler shifts. Collecting your own telescope data is an optional final activity."
+preparation: "Start with motion, coordinate systems, and Doppler shifts. Activity 2 needs legal paper for its diagram. Collecting your own telescope data is an optional final activity."
+answers: "No answer key"
+timing: "The teacher notes suggest one to two weeks for the whole sequence."
 ---
 This intensive activity sequence is intended for high school students and above. Students eventually use the DSPIRA radio horn telescope to measure Earth's speed around the Sun. The reference point for this speed is the center of the galaxy.   
 
 [Teacher's notes (view PDF)]({{ site.baseurl }}/assets/lessons/earth-orbit/teacher-notes.pdf) cover the whole activity sequence.
+They number the activities differently. A1, E2 and E3 are activities 1, 2 and 3 below. E4, E5 and E6 are activities 5, 6 and 7.
+There is no answer key, so work through the worksheets before class.
 
 This sequence has up to seven activities for using the horn telescope. 
 
@@ -39,7 +44,7 @@ For the activity files, see [How fast are we moving?]({{ site.baseurl }}/HowFast
 The Earth will be modeled as moving in a circle around the Sun.  The direction to the galactic center (GC) is included for use in later measurements.  Later Doppler calculations require Earth's velocity component toward the GC. This activity introduces velocity components graphically.  
 Student activity: [Modeling Earth's motion around the Sun student worksheet (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-orbit/modeling-earth-orbit.pdf)
 
-Student activity: [Diagram (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-orbit/model-diagram.pdf)
+Student activity: [Diagram (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-orbit/model-diagram.pdf). Print it at 100% on legal paper (8.5 x 14 inches), because students measure lengths on it.
 
 Video for the activity: [Modeling Earth's motion around the Sun teacher video](#video-ke65AuJ-j7I)
 
@@ -108,7 +113,7 @@ A working DSPIRA radio horn telescope lets students collect their own galactic-c
 ![Students observing the galactic center with a radio horn]({{ site.baseurl }}/images/program/students-observing-galactic-center.png)
 
 Students observing the galactic center with a radio horn.
-The **Observing** module covers choosing a target, setting up the telescope, and taking observations.
+The **Observing** topic covers choosing a target, setting up the telescope, and taking observations.
 [Setting up the telescope]({{ site.baseurl }}/Telescope_Setup) provides the video.
 [Horn operation tutorials]({{ site.baseurl }}/categories/observing/) collects the remaining walkthroughs.
 

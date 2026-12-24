@@ -9,10 +9,13 @@ categories: ['Astronomy']
 order: 6
 keywords: ["dark matter", "rotation curve", "redshift", "blueshift", "AP Physics", "advanced high school", "college", "worksheet", "Python", "notebook", "21 cm hydrogen line"]
 meta_description: "Use horn telescope data to plot the Milky Way rotation curve. Find instructions and classroom handouts for this DSPIRA astronomy activity."
+level: "Advanced high school and college"
 needs: "A horn telescope"
 handouts: "velocity-curve"
 equipment: "Observation handouts, Stellarium, and a calibrated horn telescope for collecting spectra. Analysis uses a spreadsheet or the optional notebook."
 preparation: "Review Doppler shifts and galactic coordinates. Replace the historical observing dates and locations before planning your own observations."
+answers: "Answers to some questions"
+timing: "The unit outline suggests spreading the unit over a semester."
 ---
 
 **Overview for the teacher**
@@ -97,7 +100,7 @@ preparation: "Review Doppler shifts and galactic coordinates. Replace the histor
 
 * [Introduction to horn telescope (view PDF)]({{ site.baseurl }}/assets/worksheets/velocity-curve/horn-introduction.pdf){: .btn .btn-wvu-blue}
 
-* [Introduction to horn telescope follow-up (view PDF)]({{ site.baseurl }}/assets/worksheets/velocity-curve/horn-introduction-answer-key.pdf)
+* [Horn telescope discussion guide for the teacher, with some answers (view PDF)]({{ site.baseurl }}/assets/worksheets/velocity-curve/horn-introduction-answer-key.pdf)
 
 * [The electromagnetic spectrum (view PDF)]({{ site.baseurl }}/assets/worksheets/velocity-curve/electromagnetic-spectrum.pdf){: .btn .btn-wvu-blue}
 

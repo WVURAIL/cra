@@ -44,7 +44,7 @@ Word comments and PowerPoint speaker notes include additional guidance.
 
 ## Plan a class
 
-Use the [Velocity curve unit]({{ '/Astronomy_VelocityCurve_Overview' | relative_url }}) for a complete classroom sequence.
+Without a telescope, use [Measuring the Earth's speed around the Sun]({{ '/EarthAroundSun' | relative_url }}). With a horn telescope, use the [velocity curve unit]({{ '/Astronomy_VelocityCurve_Overview' | relative_url }}).
 The [astronomy recordings]({{ '/Astronomy_Lecture_Recordings/' | relative_url }}) include thirteen slide decks.
 The [DSP recordings]({{ '/dsp' | relative_url }}) connect theory with laboratory exercises.
 
@@ -65,6 +65,9 @@ Keep author credits and check third-party permissions when adapting materials.
 {% when 'Astronomy lecture slides' %}<details class="teaching-downloads" id="astronomy-slides">
 {% when 'Digital signal processing slides' %}<details class="teaching-downloads" id="dsp-slides">
 {% when 'Radio astronomy slides' %}<details class="teaching-downloads" id="radio-astronomy-lecture">
+{% when 'Electromagnetic spectrum' %}<details class="teaching-downloads" id="electromagnetic-spectrum">
+{% when 'Fourier series' %}<details class="teaching-downloads" id="fourier-series">
+{% when 'Velocity curve' %}<details class="teaching-downloads" id="velocity-curve">
 {% else %}<details class="teaching-downloads" id="{{ group.title | slugify }}">
 {% endcase %}
 <summary>{{ group.title }} ({{ group.documents | size }})</summary>
@@ -117,5 +120,5 @@ Check power, connections, storage space, pointing information, and your observin
 Follow the [telescope setup lesson]({{ '/Telescope_Setup' | relative_url }}) and [calibration instructions]({{ '/HornOperation_Calibration' | relative_url }}).
 Record the target, time, pointing, receiver settings, and calibration conditions with your observations.
 
-Find circuit design notes in the [hardware guide]({{ '/hardware/' | relative_url }}).
-Use [transient research examples]({{ '/research-examples/' | relative_url }}) for advanced simulation work.
+For circuit design notes, see [Amplifier]({{ '/hardware/' | relative_url }}).
+For advanced simulation work, see [Pulsar search]({{ '/research-examples/' | relative_url }}).

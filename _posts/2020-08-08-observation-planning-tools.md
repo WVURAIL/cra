@@ -9,11 +9,13 @@ categories: ['Astronomy']
 order: 1
 keywords: ["Doppler effect", "light", "electromagnetic spectrum", "middle school", "high school", "Stellarium", "Chromebook", "worksheet"]
 meta_description: "Build the skills needed for radio astronomy observations. Explore the electromagnetic spectrum, Doppler shifts, and celestial coordinates."
+level: "Middle or high school"
 needs: "A browser and a worksheet"
-handouts: "observation-planning"
+handouts: ["observation-planning", "electromagnetic-spectrum"]
 equipment: "Internet access, student worksheets, and Stellarium Web. These introductory activities do not require a telescope."
 no_telescope: "Use the coordinate worksheet to locate targets in Stellarium Web."
 preparation: "Read the teacher notes. Choose activities covering the electromagnetic spectrum, Doppler shifts, coordinates, and sky planning."
+answers: "Answers to one worksheet"
 ---
 
 The DSPIRA astronomy module helps teachers and students make sky observations with the DSPIRA radio horn telescope.  Beginners need some basic tools first. These include finding targets in their local sky, understanding electromagnetic radiation, and learning what it reveals.  
@@ -34,6 +36,8 @@ The DSPIRA astronomy module helps teachers and students make sky observations wi
 This introductory activity asks students to research the full electromagnetic spectrum online. 
 
 Student activity: [Intro to the EM spectrum (view PDF)]({{ site.baseurl }}/assets/worksheets/electromagnetic-spectrum/radiation-introduction.pdf)
+
+A shorter exercise: [label the regions of the spectrum (view PDF)]({{ site.baseurl }}/assets/worksheets/electromagnetic-spectrum/worksheet.pdf). It has an [answer key (view PDF)]({{ site.baseurl }}/assets/worksheets/electromagnetic-spectrum/answer-key.pdf).
 
 ### Introductory video on the spectrum and radio astronomy
 
