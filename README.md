@@ -1,19 +1,26 @@
-# DSPIRA JupyterLite
+# Archive of the dspira-jupyter repository
 
-[Open the original browser editor](https://wvurail.org/dspira-jupyter/lab/) or
-[read the maintained Galactic Velocity Curve lesson](https://rail.wvu.edu/dspira/notebooks/velocity-curve/).
-The lesson provides an updated notebook and sample data for local analysis.
-To keep your own changes, download your notebook and data from the editor.
+`WVURAIL/dspira-jupyter` held a browser notebook site from June 2022. It was deleted on December 22, 2026.
+Its one DSPIRA notebook is in `lesson-examples/velocity-curve`, on the `new-site` branch of `cra`.
 
-## Published files
+This commit keeps the repository's complete history, 28 commits, with its branches.
+Ordinary clones do not download it. To get all of it (about 20 MB):
 
-GitHub Pages serves the `docs/` directory on `main` at the existing address.
-It contains the exact [2022 deployment](https://github.com/WVURAIL/dspira-site/tree/archive/dspira-jupyter/published-2022).
-The `content/` directory retains the original teaching source. The published
-version also includes Lua and SQLite examples removed from the final source.
-Rebuilding from that source alone would change the public files.
+```sh
+git init dspira-jupyter-archive
+cd dspira-jupyter-archive
+git fetch https://github.com/WVURAIL/cra.git refs/archive/dspira-jupyter/2026-12-23
+git log FETCH_HEAD
+```
 
-The original [source history](https://github.com/WVURAIL/dspira-site/tree/archive/dspira-jupyter/source-2022)
-and publication history remain available through this repository's merge
-parents. The initial project used the [JupyterLite demo](https://github.com/jupyterlite/demo)
-template. The original workflow and dependency list describe that historical build.
+| File | What it is |
+| --- | --- |
+| `commit-ids.txt` | Which commit here is which original commit. The files are identical. An email address was replaced, which gives a commit and all later ones new IDs. Commits that are not listed kept theirs |
+
+## Browse the files
+
+| Branch or pull request | Its files |
+| --- | --- |
+| `main` branch | [45f2612](https://github.com/WVURAIL/cra/tree/45f261273bed1aa124bbea236c289e099ba78802) |
+| `main` branch, as changed on December 16, 2026 | [382ce5e](https://github.com/WVURAIL/cra/tree/382ce5e1d875cb5e005b5885567b1bb941759ebc) |
+| `gh-pages` branch | [d57a164](https://github.com/WVURAIL/cra/tree/d57a164bf4ff00612936d943cb67d32071ef8bd3) |
