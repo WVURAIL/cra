@@ -1,73 +1,74 @@
-# <span style="color:red"> NOTE: THIS WEBSITE IS OUTDATED. THE NEW WEBSITE CAN BE FOUND HERE: [https://wvurail.org/dspira-lessons/](https://wvurail.org/dspira-lessons/)</span>
+# Classroom radio astronomy
 
-# Classroom Radio Astronomy
+Activities for middle and high school classes, with worksheets and teacher notes. Most of them need no telescope.
 
-![rooftop](Students_w_Horn_roof.jpg)
-This site provides support for teachers interested in doing radio astronomy in their classrooms, or anyone who wants to build a horn radio telescope. It is developed and maintained by teachers who have participated in the Digitial Signal Processing in Radio Astronomy (DSPIRA) program, which is an NSF funded Research Experiences for Teachers (RET) program at the Lane Department of Computer Science and Engineering at West Virginia University. The Principal Investigators are Professors Natalia Schmid and Kevin Bandura. The Green Bank Observatory coordinator is Richard Prestage.
+**Who it is for:** teachers who are planning a class. To learn the subject yourself, see [dspira](https://github.com/WVURAIL/dspira/tree/new-site).
 
-This site provides information on how to construct and operate a horn radio telescope as well as lesson plans and ideas on incorporating radio astronomy in the classroom.
+**Where to read it:** [rail.wvu.edu/dspira/teach](https://rail.wvu.edu/dspira/teach/) lists the activities and what each one needs. Come here to change one, or to add your own.
 
-![parkinglot](Students_w_Horn_parkinlot.jpg)
+**Related:** some activities use a horn telescope. [dspira-lessons](https://github.com/WVURAIL/dspira-lessons/tree/new-site) shows how to build one.
 
-## Radio Telescope System Construction
+John Makous started this repository in 2018 for teachers who want radio astronomy in their classrooms. Tad Herman, Howard Chun and John Makous wrote these activities.
 
-1. Horn Construction:
-      * [Detailed Horn Construction - updated 2019](/Files_uploaded/DSPIRA_Horn_Assembly_2019b.pdf)
-      * [Basic Horn Construction (older version)](/Files_uploaded/DSPIRA_Horn_Assembly.pdf)
-      * [Basic Horn Construction w/photos (older version)](/Files_uploaded/HornTelescope_Design_CRA.pdf)
-      
-2. Obtaining a Low Noise Amplifier
-  
-      The system will need a low noise amplifier for the hydrogen line (21cm) at a 1420 MHz center frequency. There are a few options for the LNA that is used with these horn telescopes:
-    
-      a. Build the LNA yourself. You will need to purchase all the components and solder the board together. This is a fun project in itself. All the schematics/hardware etc. are open and public.
-      * [Circuit schematics can be found here](/Files_uploaded/Neutral_Hydrogen_amplifier_v3.pdf).
-      * [A detailed list of LNA circuit components and how to order them](/Files_uploaded/LNA_OrderingParts_Info.pdf)
-      * The circuit board for this project can be found here: <https://oshpark.com/shared_projects/qHhrAlnI>
+## What is here
 
-      b. Use a different amplifier system using discrete components. Several options can be found through a search online. This is more expensive, but will be much easier. Here are a few suggestions:
-      * https://www.nooelec.com/store/sawbird-h1-barebones.html 
-      * https://www.tindie.com/products/gpio/radio-astronomy-hydrogen-line-low-noise-amplifier/ 
+| Path | What it is |
+| --- | --- |
+| [pages/teach.md](pages/teach.md) | The page for teachers: where to start, and what the lessons need |
+| [_posts](_posts/) | The classroom activities |
+| [assets/worksheets](assets/worksheets/) | Worksheets, as PDF and Word. Most have no answer key. [For teachers](https://rail.wvu.edu/dspira/teach/#answers) lists the ones that have answers |
+| [_data/teaching_documents/classroom.json](_data/teaching_documents/classroom.json) | The list of worksheets on the downloads page. Add a new worksheet here too |
+| [assets/lessons](assets/lessons/) | Teacher notes and background handouts |
+| [assets/templates](assets/templates/) | Word and PowerPoint templates for new material |
+| [lesson-examples/velocity-curve](lesson-examples/velocity-curve/) | The notebook and sample data of the velocity curve lesson |
+| [images](images/) | Pictures, in one folder per topic |
 
-   
-## Radio Telescope Operation
-1. [Hardware and Software Needs for Operating the Horn Telescope](/Files_uploaded/Hardware&Software_Needs_HornTelescope.pdf)
+## Which repository do you need?
 
-2. Instructions for Operating the Gnuradio spectrometer_w_cal.grc Program and Collecting Data
+Each part of the lab's telescope projects has a page on the website and a repository:
 
-   * [Quick Start Guide for Using the Calibration Block and the spectrometer_w_cal.grc Program](/Files_uploaded/Quickstart_Instructions_for_spectrum_w_cal.pdf)
-   
-   * [Detailed Guide for Using the Calibration Block and the spectrometer_w_cal.grc_ Program](/Files_uploaded/Instructions_For_Gnuradio_spectrum_w_cal.pdf)
-   
-   * [Observations Check List](/Files_uploaded/Observations_CheckList.pdf)
-   
-3. Instructions for Building a Gnuradio Spectrometer for the Horn Telescope
+| You want to | On the website | Repository |
+| --- | --- | --- |
+| Teach a class with ready activities and worksheets | [For teachers](https://rail.wvu.edu/dspira/teach/) | **This one** |
+| Learn the subject, from signals to observations | [Course](https://rail.wvu.edu/dspira/course/) | [dspira](https://github.com/WVURAIL/dspira/tree/new-site) |
+| Build a horn telescope and observe with it | [Build a telescope](https://rail.wvu.edu/dspira/start/) | [dspira-lessons](https://github.com/WVURAIL/dspira-lessons/tree/new-site) |
+| Run the telescope software, or use its GNU Radio blocks | [Telescope software](https://rail.wvu.edu/dspira/software/) | [gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/tree/new-site) |
+| Make the telescope's amplifier | [Amplifier](https://rail.wvu.edu/dspira/hardware/) | [os_radio_astro_hw](https://github.com/WVURAIL/os_radio_astro_hw/tree/new-site) |
+| Read what other telescope builders made and measured | [LightWork memos](https://rail.wvu.edu/lightwork/) | [lightwork](https://github.com/WVURAIL/lightwork/tree/new-site) |
+| See how a search for pulsars works | [Pulsar search](https://rail.wvu.edu/dspira/research-examples/) | [transient-search](https://github.com/WVURAIL/transient-search) |
+| Change the website itself | [rail.wvu.edu](https://rail.wvu.edu/) | [rail.wvu.github.io](https://github.com/WVURAIL/rail.wvu.github.io) |
 
-   * [Instructions on How to Build a Simple Gnuradio Spectrometer for a Horn Telescope, with Explanations](/Files_uploaded/Building_GnuRadio_Spectrometer_part1.pdf)
+[This picture](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/.github/REPOSITORIES.md) shows how they fit together.
 
-## Lesson Plans and Teaching Materials
+## Two versions
 
-1. [Wavelength, radiation, EM Spectrum Introduction Activity](/Files_uploaded/wavelengths_radiation_EM_intro.pdf)
+- **`new-site`**, this branch, is the current version.
+- **`main`** is the original site from 2018, online at [wvurail.org/cra](https://wvurail.org/cra/). Lesson plans, papers and other websites link to it, so it gets fixes only.
 
-2. [Fourier Transform Activity](/Files_uploaded/FourierTransform_Activity.pdf)
+Never merge one into the other.
 
-3. Velocity Curve Lessons
+The activities first appeared on [wvurail.org/dspira-lessons](https://wvurail.org/dspira-lessons/), which still has the original versions.
 
-   * [Lesson 1: Introductory Activity](/Files_uploaded/VelocityCurve_Lesson1_2018.pdf)
-   
-   * [Lesson 1: Introductory Activity Follow-up](/Files_uploaded/VelocityCurve_Lesson1_Followup_2018.pdf)
-   
-   * [Lesson 2: The Electromagnetic Spectrum](/Files_uploaded/VelocityCurve_Lesson2_2018.pdf)
-   
-   * [Lesson 3: The 21 cm Wavelength of Neutral Hydrogen](/Files_uploaded/VelocityCurve_Lesson3_2018.pdf)
-   
-   * [Lesson 4: Celestial Coordinate Systems](/Files_uploaded/VelocityCurve_Lesson4_2018.pdf)
-   
-   * [Lesson 5: Using Stellarium](/Files_uploaded/VelocityCurve_Lesson5_2018.pdf)
-   
-   * [Lesson 6: Galactic Plane Observation 1](/Files_uploaded/VelocityCurve_Lesson6_GalacticPlaneObservation1_2018.pdf)
-   
-   * [Lesson 6: Galactic Plane Observation 1 - Conclusions](/Files_uploaded/VelocityCurve_Lesson6_GalacticPlaneObservation1_Conclusions_2018.pdf)
-   
-   * [Lesson 7: Galactic Plane Observation 2](/Files_uploaded/APPhysics_AstroLesson7_GalacticPlaneObservation2_2019.pdf)
-   
+## Change something
+
+1. Edit the file on this branch. For a pull request, choose `new-site` as the base; GitHub suggests `main`.
+   To correct a worksheet, change its Word file, export the PDF again under the same name, and put both in one pull request.
+2. A check builds the whole website with your change.
+3. After the merge, the page is online within a day.
+
+You do not need a GitHub account for this. You can email a correction or a draft to rail@wvu.edu.
+
+To work on your own computer, download only this branch:
+
+```sh
+git clone --branch new-site --single-branch https://github.com/WVURAIL/cra.git
+```
+
+[The contributor guide](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/CONTRIBUTING.md) explains how to add an activity or a worksheet.
+[This page](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/README.md#preview-the-site) shows how to preview the website with your copy of this branch: add `--classroom` and the name of its folder.
+
+Everything here is public. Keep student records and restricted answer keys in your school's own system.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Keep the author credits in the worksheets and handouts.
